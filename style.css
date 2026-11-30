@@ -1,0 +1,25 @@
+.container{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 200px);
+}
+.producti{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 200px);
+}
+.box{
+    height: 200px;
+    background-color: grey;
+}
+.tallbox{
+    height: 1fr;
+    grid-row: span 2;
+    background-color: grey;
+}
+.product{
+    width: 200px;
+    height: 200px;
+    grid-row: span 2;
+    background-color: grey;
+}
